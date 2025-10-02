@@ -1,0 +1,73 @@
+@import './colors.css';
+@import './common.css';
+
+.Foro {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main forum section */
+main {
+  flex-grow: 1;
+  padding: 24px 32px;
+}
+
+.foro-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.foro-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nuevo-post {
+  background-color: #0f9d58;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nuevo-post:hover {
+  background-color: #0c7a43;
+}
+
+/* Categories buttons */
+.categorias {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.categoria {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #202124;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.categoria.active {
+  background-color: #0f9d58;
+  color: white;
+}
+
+.categoria:hover:not(.active) {
+  background-color: #cfcfcf;
+}
+
+/* Additional styling can be added for posts and other elements as needed */

@@ -1,0 +1,63 @@
+@import './colors.css';
+@import './common.css';
+
+.PagIndividual {
+  min-height: 100vh;
+  background-color: #d7e9d1; /* verde claro de fondo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.form-container {
+  background-color: #e6f0e6; /* verde muy claro para el contenedor */
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input[type="text"],
+select {
+  padding: 12px 15px;
+  border: 2px solid var(--green-medium);
+  border-radius: 8px;
+  font-size: 1rem;
+  color: var(--green-darker);
+  background-color: white;
+  transition: border-color 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+  border-color: var(--green-dark);
+  background-color: #e6f4e6;
+}
+
+.solicitar-btn {
+  margin-top: 20px;
+  padding: 12px 0;
+  background-color: var(--green-medium);
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 8px rgba(0, 100, 0, 0.3);
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.solicitar-btn:hover {
+  background-color: var(--green-dark);
+  box-shadow: 0 6px 10px rgba(0, 120, 0, 0.5);
+}

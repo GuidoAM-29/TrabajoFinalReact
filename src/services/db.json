@@ -1,0 +1,267 @@
+{
+  "usuarios": [
+    {
+      "id": "b8e8",
+      "nombre": "Prueba",
+      "correo": "prueba",
+      "contraseña": "prueba"
+    },
+    {
+      "id": "4643",
+      "nombre": "Pedro Gadicto",
+      "correo": "pedro@gadicto.com",
+      "contraseña": "1234"
+    },
+    {
+      "id": "7ec2",
+      "nombre": "Leandro Gado",
+      "correo": "gado@gmail.com",
+      "contraseña": "Gado25"
+    },
+    {
+      "id": "540f",
+      "nombre": "Elena Nito del Bosque",
+      "correo": "Nito@gmai.com",
+      "contraseña": "aaaa"
+    },
+    {
+      "id": "fa91"
+    },
+    {
+      "id": "89d1",
+      "nombre": "",
+      "correo": "",
+      "contraseña": ""
+    },
+    {
+      "id": "6cb5",
+      "nombre": "Leandro Gad",
+      "correo": "Prueba",
+      "contraseña": "Prueba"
+    },
+    {
+      "id": "16cd",
+      "nombre": "Xinia Mora",
+      "correo": "Ximora",
+      "contraseña": "Xinia1572"
+    }
+  ],
+  "solicitudes": [
+    {
+      "id": "966c",
+      "direccion": "Barrio San Roque, Calle Fallas",
+      "horario": "",
+      "cantidad": "5",
+      "notas": "sdfghjkl",
+      "residuos": "on"
+    },
+    {
+      "id": "f5bb",
+      "direccion": "Calle Tela Tragas",
+      "horario": "Tarde (13:00-17:00)",
+      "cantidad": "10",
+      "notas": "Tengo hambre w",
+      "residuos": "on"
+    },
+    {
+      "id": "1e42",
+      "direccion": "Barrio San Roque, Calle Fallas",
+      "horario": "",
+      "cantidad": "7",
+      "notas": ",jiuhiygh",
+      "residuos": "on"
+    },
+    {
+      "id": "2ac2",
+      "direccion": "San Rafael Abajo",
+      "horario": "",
+      "cantidad": "7",
+      "notas": "TQM caja negra",
+      "residuos": "on"
+    },
+    {
+      "id": "aeac",
+      "direccion": "San Juan de Dioa",
+      "horario": "Tarde (13:00-17:00)",
+      "cantidad": "8",
+      "notas": "No sé",
+      "residuos": "on"
+    },
+    {
+      "id": "8b1f",
+      "direccion": "San Vito",
+      "horario": "",
+      "cantidad": "12",
+      "notas": "Rice Shower my beloved",
+      "residuos": "on"
+    },
+    {
+      "id": "4286",
+      "direccion": "Barrio San Roque, Calle Fallas",
+      "horario": "",
+      "cantidad": "12",
+      "notas": "Hola",
+      "residuos": "on"
+    },
+    {
+      "id": "8025",
+      "direccion": "Barrio San Roque, Calle Fallas",
+      "horario": "",
+      "cantidad": "12",
+      "notas": "Hola",
+      "residuos": "on"
+    },
+    {
+      "id": "c8d2",
+      "direccion": "Calle Fallas",
+      "horario": "",
+      "cantidad": "10",
+      "notas": "Pruebas",
+      "residuos": "on"
+    },
+    {
+      "id": "e314",
+      "direccion": "Calle Fallas",
+      "horario": "",
+      "cantidad": "10",
+      "notas": "Pruebas",
+      "residuos": "on"
+    },
+    {
+      "id": "69ec",
+      "direccion": "Aguas Claras",
+      "horario": "Tarde (13:00-17:00)",
+      "cantidad": "15",
+      "notas": "DWUDFHSUFHEWUFHIDJAFHWODIOsjdf",
+      "residuos": "on"
+    },
+    {
+      "id": "b20a",
+      "direccion": "Aguas Claras",
+      "horario": "Tarde (13:00-17:00)",
+      "cantidad": "15",
+      "notas": "DWUDFHSUFHEWUFHIDJAFHWODIOsjdf",
+      "residuos": "on"
+    }
+  ],
+  "centros": [
+    {
+      "id": "70a5",
+      "nombreCentro": "Compostaje facil",
+      "horario": "L-V 8:00 AM - 10:00 A.M",
+      "ubicacion": "Por ahí",
+      "aceptaMateriales": "",
+      "ratings": [
+        {
+          "userId": "guest",
+          "stars": 5
+        }
+      ],
+      "averageRating": 5,
+      "comments": [
+        {
+          "userId": "guest",
+          "comment": "xd",
+          "date": "2025-09-30T21:29:03.757Z"
+        }
+      ]
+    },
+    {
+      "id": "08f7",
+      "nombreCentro": "Rio Azúl",
+      "horario": "LUN-VIE de 7:00 a 15:00",
+      "ubicacion": "Rio Azúl",
+      "aceptaMateriales": "Residuos Orgánicos",
+      "ratings": [
+        {
+          "userId": "guest",
+          "stars": 5
+        }
+      ],
+      "averageRating": 5,
+      "comments": [
+        {
+          "userId": "guest",
+          "comment": "Muchas Gracias",
+          "date": "2025-09-30T21:15:21.850Z"
+        },
+        {
+          "userId": "guest",
+          "comment": "De nada",
+          "date": "2025-09-30T21:29:14.469Z"
+        }
+      ]
+    },
+    {
+      "id": "c61e",
+      "nombreCentro": "Centro de Acopio La Capri",
+      "horario": "De 7:00 AM a 11:30 AM",
+      "ubicacion": "La Capri",
+      "aceptaMateriales": "Todos",
+      "ratings": [
+        {
+          "userId": "guest",
+          "stars": 5
+        }
+      ],
+      "averageRating": 5,
+      "comments": []
+    },
+    {
+      "id": "4b57",
+      "nombreCentro": "Centro de Compostaje La Libertad",
+      "horario": "SÁB-DOM de 8:00 a 14:00",
+      "ubicacion": "San Antonio",
+      "aceptaMateriales": "todo",
+      "ratings": [
+        {
+          "userId": "guest",
+          "stars": 4
+        }
+      ],
+      "averageRating": 4,
+      "comments": []
+    },
+    {
+      "id": "780e",
+      "nombreCentro": "Alajuela",
+      "horario": "14:30",
+      "ubicacion": "´Por ahí",
+      "aceptaMateriales": "plastico",
+      "ratings": [
+        {
+          "userId": "guest",
+          "stars": 2
+        }
+      ],
+      "averageRating": 2,
+      "comments": []
+    }
+  ],
+  "posts": [
+    {
+      "id": "f6e1",
+      "titulo": "Ayuda",
+      "contenido": "Ayuda me están embargando la casa",
+      "categoria": "Tips"
+    },
+    {
+      "id": "67ed",
+      "titulo": "Prueba",
+      "contenido": "Prueba",
+      "categoria": "Preguntas"
+    },
+    {
+      "id": "8764",
+      "titulo": "prueba 2",
+      "contenido": "prueba2",
+      "categoria": "Recetas"
+    },
+    {
+      "id": "7dca",
+      "titulo": "Cómo se composta?",
+      "contenido": "Ayuda necesito saber cómo puedo hacer un compostaje",
+      "categoria": "Preguntas"
+    }
+  ]
+}

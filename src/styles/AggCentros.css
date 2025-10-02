@@ -1,0 +1,47 @@
+@import './colors.css';
+@import './common.css';
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--green-light);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.form-card {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  box-sizing: border-box;
+}
+
+.form-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-card input[type="text"],
+.form-card select {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  display: block;
+}
+
+.form-card button {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  display: block;
+  margin-top: 10px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}

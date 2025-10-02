@@ -1,0 +1,44 @@
+/* Common input and select styles */
+input[type="text"],
+select {
+  padding: 10px 12px;
+  border: 2px solid var(--green-medium);
+  border-radius: 6px;
+  font-size: 1rem;
+  color: var(--green-darker);
+  background-color: white;
+  transition: border-color 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+  border-color: var(--green-dark);
+  background-color: #e6f4e6;
+}
+
+/* Common button styles */
+button,
+.registrar-btn,
+.ver-detalles-btn {
+  padding: 12px 20px;
+  background-color: var(--green-dark);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 100, 0, 0.3);
+  font-size: 1.1rem;
+  width: 100%;
+}
+
+button:hover,
+.registrar-btn:hover,
+.ver-detalles-btn:hover {
+  background-color: var(--green-darker);
+  box-shadow: 0 6px 8px rgba(0, 120, 0, 0.5);
+}

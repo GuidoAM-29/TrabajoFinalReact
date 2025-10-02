@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-page {
+  background-image: url(https://png.pngtree.com/thumb_back/fh260/back_our/20190617/ourmid/pngtree-creative-environmental-protection-background-material-template-image_125709.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-page div {
+  background-color: hsla(0, 0%, 100%, 0.336);
+  padding: 40px 30px;
+}
+
+.login-page .encabezado h2 {
+  color: #41bb11;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.login-page input[type="email"],
+.login-page input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.login-page button[type="button"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #18f223;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-page button[type="button"]:hover {
+  background-color: #165ec9;
+}
+
+.login-page button[type="btnLog"] {
+  background: none;
+  border: none;
+  color: #1877f2;
+  margin-top: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-page button[type="btnLog"]:hover {
+  color: #165ec9;
+}

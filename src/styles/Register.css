@@ -1,0 +1,70 @@
+/* Center the form container on the page */
+.registro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url(https://p4.wallpaperbetter.com/wallpaper/990/1002/373/recycle-sign-wallpaper-preview.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Inner container for the form */
+.registro > div {
+  background: rgba(78, 255, 34, 0);
+  padding: 40px 50px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.15);
+  width: 360px;
+  box-sizing: border-box;
+}
+
+/* Header style */
+.registro header h2 {
+  margin: 0 0 20px 0;
+  font-weight: 600;
+  font-size: 28px;
+  color: #1c1e21; /* Facebook dark text */
+  text-align: center;
+}
+
+/* Style inputs */
+.registro input[type="text"],
+.registro input[type="email"],
+.registro input[type="password"] {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.registro input[type="text"]:focus,
+.registro input[type="email"]:focus,
+.registro input[type="password"]:focus {
+  border-color: #1877f2; /* Facebook blue focus */
+  outline: none;
+}
+
+/* Style the button */
+.registro button {
+  width: 100%;
+  background-color: #1dd10c; /* Facebook blue */
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 14px 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.registro button:hover {
+  background-color: #23960c; /* Darker blue on hover */
+}
